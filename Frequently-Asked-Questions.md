@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ### Menusuite objects are not yet supported. What do I do?
 
 Two primary purposes of menusuites are to:
