@@ -11,6 +11,9 @@ The first purpose cannot be achieved in extensions V2 just yet, we plan on addin
 Right now you can only use the property with application objects from your own module. Later on the property will be extended to base application objects for which full permissions are granted in the license.
 
 ### DotNet types are not available in Extensions V2. What now?
+On-Premise:
+DotNet interop will be available at some point in the future but not in the NAV release this year.
+SaaS:
 DotNet interop is not available due to safety issues in running arbitrary .NET code on cloud servers.
 There are at least 2 possibilities that we recommend:
 1)	With each monthly update we are providing new AL types that replace the most typical usages of .NET like HTTP, JSON, XML, StringBuilder, Dictionaries and Lists.  Many .NET usages can be replaced directly by these new AL types resulting in much cleaner code.
@@ -22,3 +25,10 @@ http://vjeko.com/invoking-azure-functions-al/
 
 ### The type or method 'XYZ' cannot be used for 'Extension' development.
 We have blocked off a certain set of functions from being directly called from Extension code. The approach was based on a conservative static analysis resulting in some functions being blocked unnecessarily. If you require to use one or more of these functions please log an issue and provide a full list. We will analyze the request and unblock functions deemed safe.
+
+### How to use control add-ins the AL language?
+JavaScript control add-ins are not yet available. We are working on a new approach that doesn't rely on .NET interface as the AL - JavaScript interop specification. It should be available around November Update timeframe.
+SaaS:
+.NET control add-ins will not be available since the web client cannot execute .NET code.  
+On-Premise:
+.NET control add-ins will be available in the future. No timelime at this point.
