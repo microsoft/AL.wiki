@@ -16,12 +16,14 @@ DotNet interop will be available at some point in the future but not in the NAV 
 SaaS:  
 DotNet interop is not available due to safety issues in running arbitrary .NET code on cloud servers.
 There are at least 2 possibilities that we recommend:
-1)	With each monthly update we are providing new AL types that replace the most typical usages of .NET like HTTP, JSON, XML, StringBuilder, Dictionaries and Lists.  Many .NET usages can be replaced directly by these new AL types resulting in much cleaner code.
+1)	With each monthly update we are providing new AL types that replace the most typical usages of .NET like HTTP, JSON, XML, StringBuilder, Dictionaries and Lists.  Many .NET usages can be replaced directly by these new AL types resulting in much cleaner code. 
+Documentation: https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-restapi-overview
 2)	For things not possible to achieve in AL code we recommend using Azure Functions to host the DLL or C# code previously embedded in NAV and call that service from AL
 I recommend the following blog posts from our MVPs to understand it in more depth:
 http://vjeko.com/state-net-affairs/  
 http://www.kauffmann.nl/2017/06/24/al-support-for-rest-web-services/  
 http://vjeko.com/invoking-azure-functions-al/
+3)      We offer an open source GitHub repository where you can submit .NET type wrappers that, if accepted, will be included in the base application: https://github.com/Microsoft/cal-open-library 
 
 ### The type or method 'XYZ' cannot be used for 'Extension' development.
 We have blocked off a certain set of functions from being directly called from Extension code. The approach was based on a conservative static analysis resulting in some functions being blocked unnecessarily. If you require to use one or more of these functions please log an issue and provide a full list. We will analyze the request and unblock functions deemed safe.
