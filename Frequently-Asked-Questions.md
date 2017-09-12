@@ -1,3 +1,8 @@
+### How to get started?
+Please start by having a look at our app development landing page located at https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-develop-apps-for-fin and follow the step by step guidelines to get set up.
+You can then have a look at the Getting Started section of the developer documentation:
+https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-get-started
+
 ### Menusuite objects are not yet supported. What do I do?
 
 Two primary purposes of menusuites are to:
