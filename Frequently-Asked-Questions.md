@@ -12,7 +12,7 @@ Two primary purposes of menusuites are to:
 The first purpose cannot be achieved in extensions V2 just yet, we plan on adding a different mechanism. The second purpose can be achieved by extending the Navigation Pane page and/or by adding Actions to other existing pages that can serve as a navigation starting point. See [Extending Navigation Pane #669](https://github.com/Microsoft/AL/issues/669) for an example.
 
 ### How to upgrade Extension V1 to Extension V2
-See the extensive comment in [Issue #721] (https://github.com/Microsoft/AL/issues/721#issuecomment-334324104)
+See the extensive comment in [Issue #721](https://github.com/Microsoft/AL/issues/721#issuecomment-334324104)
 
 ### Permission property - cannot grant permissions to objects outside of current module
 
