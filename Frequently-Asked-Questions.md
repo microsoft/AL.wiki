@@ -3,6 +3,9 @@ Please start by having a look at our app development landing page located at htt
 You can then have a look at the Getting Started section of the developer documentation:
 https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-get-started
 
+Our blog post series provides a good overview for features that were added in each month:
+https://blogs.msdn.microsoft.com/nav/2017/10/12/nav-development-preview-october-update/
+
 ### Menusuite objects are not yet supported. What do I do?
 
 Two primary purposes of menusuites are to:
@@ -13,10 +16,6 @@ The first purpose cannot be achieved in extensions V2 just yet, we plan on addin
 
 ### How to upgrade Extension V1 to Extension V2
 See the extensive comment in [Issue #721](https://github.com/Microsoft/AL/issues/721#issuecomment-334324104)
-
-### Permission property - cannot grant permissions to objects outside of current module
-
-Right now you can only use the property with application objects from your own module. Later on the property will be extended to base application objects for which full permissions are granted in the license.
 
 ### DotNet types are not available in Extensions V2. What now?
 On-Premise:  
@@ -36,10 +35,3 @@ http://vjeko.com/invoking-azure-functions-al/
 
 ### The type or method 'XYZ' cannot be used for 'Extension' development.
 We have blocked off a certain set of functions from being directly called from Extension code. The approach was based on a conservative static analysis resulting in some functions being blocked unnecessarily. If you require to use one or more of these functions please log an issue and provide a full list. We will analyze the request and unblock functions deemed safe.
-
-### How to use control add-ins the AL language?
-JavaScript control add-ins are not yet available. We are working on a new approach that doesn't rely on .NET interface as the AL - JavaScript interop specification. It should be available around November Update timeframe.  
-SaaS:  
-.NET control add-ins will not be available since the web client cannot execute .NET code.  
-On-Premise:  
-.NET control add-ins will be available in the future. No timelime at this point.
