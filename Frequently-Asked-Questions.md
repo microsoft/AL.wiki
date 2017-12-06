@@ -6,6 +6,14 @@ https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-get-started
 Our blog post series provides a good overview for features that were added in each month:
 https://blogs.msdn.microsoft.com/nav/2017/10/12/nav-development-preview-october-update/
 
+### Which version of the AL Language extension should I use?
+1. For NAV 2018 you should use the AL Language extension that is installed together with the product (minimum version 0.12.XXX).
+2. For the Cloud sandboxes you should use the AL Language extension available on the VS Code Marketplace.
+3. For latest Developer Preview releases you should use the AL Language extension that is available on the docker images.
+
+### How to enable the new debugger?
+https://docs.microsoft.com/en-gb/dynamics-nav/developer/devenv-debugging
+
 ### Menusuite objects are not yet supported. What do I do?
 
 Two primary purposes of menusuites are to:
