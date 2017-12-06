@@ -23,7 +23,13 @@ Two primary purposes of menusuites are to:
 The first purpose can be be achieved in extensions V2 just yet, we plan on adding a different mechanism. The second purpose can be achieved by extending the Navigation Pane page and/or by adding Actions to other existing pages that can serve as a navigation starting point. See [Extending Navigation Pane #669](https://github.com/Microsoft/AL/issues/669) for an example.
 
 ### How to upgrade Extension V1 to Extension V2
-See the extensive comment in [Issue #721](https://github.com/Microsoft/AL/issues/721#issuecomment-334324104)
+See the following documentation topics:
+https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-upgrading-extensions
+https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-upgrade-v1-to-v2-overview
+
+The comment on the following issue also contains useful information [Issue #721](https://github.com/Microsoft/AL/issues/721#issuecomment-334324104)
+
+
 
 ### File APIs are not available in Extensions V2. What to do?
 Code that relied on temporary files needs to be rewritten to rely on InStream and OutStream types. 
