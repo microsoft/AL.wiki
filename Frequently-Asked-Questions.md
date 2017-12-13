@@ -14,13 +14,15 @@ https://blogs.msdn.microsoft.com/nav/2017/10/12/nav-development-preview-october-
 ### How to enable the new debugger?
 https://docs.microsoft.com/en-gb/dynamics-nav/developer/devenv-debugging
 
-### Menusuite objects are not yet supported. What do I do?
+### Menusuite objects are not supported. What do I do?
 
 Two primary purposes of menusuites are to:
 - Make pages searchable
 - Make pages accessible through a navigation structure
 
-The first purpose can be be achieved in extensions V2 just yet, we plan on adding a different mechanism. The second purpose can be achieved by extending the Navigation Pane page and/or by adding Actions to other existing pages that can serve as a navigation starting point. See [Extending Navigation Pane #669](https://github.com/Microsoft/AL/issues/669) for an example.
+The first purpose can be achieved in extensions V2 by using the new properties added to Pages and Reports. See this blog post for more details: https://blogs.msdn.microsoft.com/nav/2017/12/06/nav-development-preview-december-update/
+
+The second purpose can be achieved by extending the Navigation Pane page and/or by adding Actions to other existing pages that can serve as a navigation starting point. See [Extending Navigation Pane #669](https://github.com/Microsoft/AL/issues/669) for an example.
 
 ### How to upgrade Extension V1 to Extension V2
 See the following documentation topics:
