@@ -70,7 +70,7 @@ The proposal to release On-Prem version on a more frequent basis, in sync with t
 
 Having said that, we will back-port selected features to NAV 2018 but it will be a case by case decision dependent on the costs/benefits of doing so. It will mean finding a balance between fixing truly blocking issues on NAV 2018 vs completing new feature development for the latest version (for example, we will be back-porting the fix for #62 to NAV 2018).
 
-# What do all the labels assigned to issues mean?
+### What do all the labels assigned to issues mean?
 We use labels both for categorizing issues into types as well as tracking the issue lifecycle. 
 
 Issues fall into the following types:
