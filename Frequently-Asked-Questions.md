@@ -69,3 +69,22 @@ As a bit of technical background - codebase between D365 and On-Prem is in fact 
 The proposal to release On-Prem version on a more frequent basis, in sync with the cloud version is something that we are aware of but it is a bigger, product-wise decision that will not be retro-actively made for NAV 2018. Such a decision would also have significant support, upgrade and development process consequences that need to be considered in a context broader than dev tools.
 
 Having said that, we will back-port selected features to NAV 2018 but it will be a case by case decision dependent on the costs/benefits of doing so. It will mean finding a balance between fixing truly blocking issues on NAV 2018 vs completing new feature development for the latest version (for example, we will be back-porting the fix for #62 to NAV 2018).
+
+# What do all the labels assigned to issues mean?
+We use labels both for categorizing issues into types as well as tracking the issue lifecycle. 
+
+Issues fall into the following types:
+- investigate - issue requires further investigation, not clear yet if it's a bug or an environment-specific issue
+- question - question about functionality, not a product defect
+- bug - product defect
+- enhancement - a functional change/improvement to an existing feature area
+- suggestion - larger suggestion, something we might want to consider in the future
+- event-request - request for a new event
+- function-expose - request to mark a function as external
+- V1-blocker - if the particular issue blocks conversion of an existing V1 App 
+
+The lifecycle for issues is (mix of label + milestone + open/closed state):
+- input-needed -  we need more information about the problem from the author
+- accepted -  we accepted the issue for development  
+- ships-in-future-update + milestone marked -  the issue was fixed in our source code repository and ships in the marked Milestone  
+- Closed and delivered - when the issue shipped in a public Dev Preview release
