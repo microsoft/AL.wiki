@@ -88,3 +88,6 @@ The lifecycle for issues is (mix of label + milestone + open/closed state):
 - accepted -  we accepted the issue for development  
 - ships-in-future-update + milestone marked -  the issue was fixed in our source code repository and ships in the marked Milestone  
 - Closed and delivered - when the issue shipped in a public Dev Preview release
+
+### NAV 2018 issues
+This repository is dedicated to handling issues and feedback for the latest Developer Preview releases of the AL development tools for Dynamics 365 "Tenerife". If you run into an issue on NAV 2018 you are welcome to report it here and if it reproduces on the latest codebase we will fix it. However, to get the fix backported to NAV 2018 or to get a fix for an issue that no longer reproduces on the latest release you need to open a regular support case. 
