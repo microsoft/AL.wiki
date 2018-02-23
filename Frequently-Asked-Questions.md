@@ -7,7 +7,7 @@ Our blog post series provides a good overview for features that were added in ea
 https://blogs.msdn.microsoft.com/nav/2017/10/12/nav-development-preview-october-update/
 
 ### Which version of the AL Language extension should I use?
-1. For NAV 2018 you should use the AL Language extension that is installed together with the product (version 0.12.XXX). (Available as a VSIX installer in the ModernDev folder on the product DVD)
+1. For NAV 2018 you should use the AL Language extension that is installed together with the product (version 0.12.XXX). (Available as a VSIX installer in the ModernDev folder on the product DVD). This needs to be repeated after each CU upgrade.
 2. For the Cloud sandboxes you should use the AL Language extension available on the VS Code Marketplace.
 3. For latest Developer Preview releases you should use the AL Language extension that is available on the docker images.
 
