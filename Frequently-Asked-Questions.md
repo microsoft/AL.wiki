@@ -42,9 +42,10 @@ We are considering a virtualized temporary file system to make working with temp
 ### DotNet types are not available in Extensions V2. What now?
 SaaS:  
 DotNet interop is not available due to safety issues in running arbitrary .NET code on cloud servers.
-There are at least 2 possibilities that we recommend:
+We recommend the following approaches to achieve your business scenario that previously relied on .NET:
 1)	With each monthly update we are providing new AL types that replace the most typical usages of .NET like HTTP, JSON, XML, StringBuilder, Dictionaries and Lists.  Many .NET usages can be replaced directly by these new AL types resulting in much cleaner code. 
 Documentation: https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-restapi-overview
+
 2)	For things not possible to achieve in AL code we recommend using Azure Functions to host the DLL or C# code previously embedded in NAV and call that service from AL
 I recommend the following blog posts from our MVPs to understand it in more depth:
 http://vjeko.com/state-net-affairs/  
