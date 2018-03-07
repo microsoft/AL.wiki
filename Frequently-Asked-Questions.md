@@ -1,7 +1,7 @@
 ### How to get started?
 Please start by having a look at our app development landing page located at https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-develop-apps-for-fin and follow the step by step guidelines to get set up.
 You can then have a look at the Getting Started section of the developer documentation:
-https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-get-started
+https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-get-started
 
 Our blog post series provides a good overview for features that were added in each month:
 https://blogs.msdn.microsoft.com/nav/2017/10/12/nav-development-preview-october-update/
@@ -44,7 +44,7 @@ SaaS:
 DotNet interop is not available due to safety issues in running arbitrary .NET code on cloud servers.
 We recommend the following approaches to achieve your business scenario that previously relied on .NET:
 1)	With each monthly update we are providing new AL types that replace the most typical usages of .NET like HTTP, JSON, XML, StringBuilder, Dictionaries and Lists.  Many .NET usages can be replaced directly by these new AL types resulting in much cleaner code. 
-Documentation: https://msdn.microsoft.com/en-us/dynamics-nav/developer/devenv-restapi-overview
+Documentation: https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-restapi-overview
 
 2)	For things not possible to achieve in AL code we recommend using Azure Functions to host the DLL or C# code previously embedded in NAV and call that service from AL
 I recommend the following blog posts from our MVPs to understand it in more depth:
