@@ -40,8 +40,6 @@ Code that relied on permanent files needs to be rewritten to use another form of
 We are considering a virtualized temporary file system to make working with temporary files available in the cloud in the future.
 
 ### DotNet types are not available in Extensions V2. What now?
-On-Premise:  
-DotNet interop will be available at some point in the future but not in the NAV release this year.  
 SaaS:  
 DotNet interop is not available due to safety issues in running arbitrary .NET code on cloud servers.
 There are at least 2 possibilities that we recommend:
@@ -54,6 +52,9 @@ http://www.kauffmann.nl/2017/06/24/al-support-for-rest-web-services/
 http://vjeko.com/invoking-azure-functions-al/
 
 3) We offer an open source GitHub repository where you can submit .NET type wrappers that, if accepted, will be included in the base application: https://github.com/Microsoft/cal-open-library 
+
+On-Premise:  
+We still encourage you to use the above resources to minimize your reliance on DotNet to make your solutions easily portable to the cloud. However, we are working on adding DotNet interop support to the new development environment and it will eventually be available. 
 
 ### The type or method 'XYZ' cannot be used for 'Extension' development.
 We have blocked off a certain set of functions from being directly called from Extension code. The approach was based on a conservative static analysis resulting in some functions being blocked unnecessarily. If you require to use one or more of these functions please log an issue and provide a full list. We will analyze the request and unblock functions deemed safe.
