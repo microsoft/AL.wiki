@@ -96,4 +96,4 @@ This GitHub repository is dedicated to handling issues and feedback for the late
 You can open Support Request to CSS through PartnerSource portal or contact your Service Account Manager (SAM) in the local subsidiary to understand what is included in your contract as of support incident and PAH (Partner Advisory Hours). Your SAM might also step by step direct you how to open a support request or how to get credentials if this is the first time for you / your company. 
 
 ### How to write extensions for a customized base application On-Premise?
-To work with a customized base application please side by side with Extensions V2 please follow these steps: https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-running-cside-and-al-side-by-side
+To work with a customized base application side by side with Extensions V2 please follow these steps: https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-running-cside-and-al-side-by-side
