@@ -91,9 +91,12 @@ The lifecycle for issues is (mix of label + milestone + open/closed state):
 - ships-in-future-update + milestone marked -  the issue was fixed in our source code repository and ships in the marked Milestone  
 - Closed and delivered - when the issue shipped in a public Dev Preview release
 
-### NAV 2018 issues
+### I found an issue on NAV 2018, what do I do?
 This GitHub repository is dedicated to handling issues and feedback for the latest Developer Preview releases of the AL development tools for Dynamics 365 "Tenerife". If you run into an issue on NAV 2018 you are welcome to report it here and if it reproduces on the latest codebase we will fix it. However, to get the fix backported to NAV 2018 or to get a fix for an issue that no longer reproduces on the latest release you need to open a regular support case. 
 You can open Support Request to CSS through PartnerSource portal or contact your Service Account Manager (SAM) in the local subsidiary to understand what is included in your contract as of support incident and PAH (Partner Advisory Hours). Your SAM might also step by step direct you how to open a support request or how to get credentials if this is the first time for you / your company. 
 
+### I found an issue not related to AL development, what do I do?
+Similarly to the above question, an issue not related to AL development is beyond the scope of this GitHub repository. In these cases please open Support Request to CSS through PartnerSource portal or contact your Service Account Manager (SAM) in the local subsidiary to understand what is included in your contract as of support incident and PAH (Partner Advisory Hours). Your SAM might also step by step direct you how to open a support request or how to get credentials if this is the first time for you / your company. 
+ 
 ### How to write extensions for a customized base application On-Premise?
 To work with a customized base application side by side with Extensions V2 please follow these steps: https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-running-cside-and-al-side-by-side
