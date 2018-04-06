@@ -12,7 +12,7 @@ http://www.kauffmann.nl/2017/06/24/al-support-for-rest-web-services/
 http://vjeko.com/invoking-azure-functions-al/  
 http://www.kauffmann.nl/2017/07/18/al-web-service-examples/ - Barcode Generation using Azure Function
 
-4. VSIX versioning:
+4. VSIX versioning  
 http://www.kauffmann.nl/2017/12/15/the-different-al-extensions-versions-for-visual-studio-code/
 
 
