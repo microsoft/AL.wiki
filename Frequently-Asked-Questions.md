@@ -11,6 +11,8 @@ https://blogs.msdn.microsoft.com/nav/2017/10/12/nav-development-preview-october-
 2. For the Cloud sandboxes you should use the AL Language extension available on the VS Code Marketplace.
 3. For latest Developer Preview releases you should use the AL Language extension that is available on the docker images.
 
+Also take a look at this blog post which details which Docker image to use: https://blogs.msdn.microsoft.com/freddyk/2018/04/16/which-docker-image-is-the-right-for-you/
+
 ### How to enable the new debugger?
 https://docs.microsoft.com/en-gb/dynamics-nav/developer/devenv-debugging
 
