@@ -14,7 +14,7 @@ https://blogs.msdn.microsoft.com/nav/2018/07/30/developer-preview-july-2018-upda
 Also take a look at this blog post which details which Docker image to use: https://blogs.msdn.microsoft.com/freddyk/2018/04/16/which-docker-image-is-the-right-for-you/
 
 ### How to enable the new debugger?
-https://docs.microsoft.com/en-gb/dynamics-nav/developer/devenv-debugging
+https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-debugging
 
 ### Menusuite objects are not supported. What do I do?
 
