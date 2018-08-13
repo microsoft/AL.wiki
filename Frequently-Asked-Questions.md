@@ -27,13 +27,11 @@ The first purpose can be achieved in extensions V2 by using the new properties a
 The second purpose can be achieved by extending the Navigation Pane page and/or by adding Actions to other existing pages that can serve as a navigation starting point. See [Extending Navigation Pane #669](https://github.com/Microsoft/AL/issues/669) for an example.
 
 ### How to upgrade Extension V1 to Extension V2
-See the following documentation topics:
-https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-upgrading-extensions
-https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-upgrade-v1-to-v2-overview
+See the following documentation topics:  
+https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-upgrading-extensions  
+https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-v1-to-v2-overview
 
 The comment on the following issue also contains useful information [Issue #721](https://github.com/Microsoft/AL/issues/721#issuecomment-334324104)
-
-
 
 ### File APIs are not available in Extensions V2. What to do?
 Code that relied on temporary files needs to be rewritten to rely on InStream and OutStream types. 
@@ -46,7 +44,7 @@ SaaS:
 DotNet interop is not available due to safety issues in running arbitrary .NET code on cloud servers.
 We recommend the following approaches to achieve your business scenario that previously relied on .NET:
 1)	With each monthly update we are providing new AL types that replace the most typical usages of .NET like HTTP, JSON, XML, StringBuilder, Dictionaries and Lists.  Many .NET usages can be replaced directly by these new AL types resulting in much cleaner code. 
-Documentation: https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-restapi-overview
+https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-restapi-overview  
 
 2)	For things not possible to achieve in AL code we recommend using Azure Functions to host the DLL or C# code previously embedded in NAV and call that service from AL
 I recommend the following blog posts from our MVPs to understand it in more depth:
