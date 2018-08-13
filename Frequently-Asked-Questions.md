@@ -1,10 +1,10 @@
 ### How to get started?
-Please start by having a look at our app development landing page located at https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-develop-apps-for-fin and follow the step by step guidelines to get set up.
-You can then have a look at the Getting Started section of the developer documentation:
-https://docs.microsoft.com/en-us/dynamics-nav/developer/devenv-get-started
+Please start by having a look at our app development landing page located at https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-get-started and follow the step by step guidelines to get set up.
+You can then have a look at the Building Your First extension section of the developer documentation:
+https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extension-example
 
 Our blog post series provides a good overview for features that were added in each month:
-https://blogs.msdn.microsoft.com/nav/2017/10/12/nav-development-preview-october-update/
+https://blogs.msdn.microsoft.com/nav/2018/07/30/developer-preview-july-2018-update/
 
 ### Which version of the AL Language extension should I use?
 1. For NAV 2018 you should use the AL Language extension that is installed together with the product (version 0.12.XXX). (Available as a VSIX installer in the ModernDev folder on the product DVD). This needs to be repeated after each CU upgrade.
