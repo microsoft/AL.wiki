@@ -32,3 +32,8 @@ https://docs.microsoft.com/da-dk/dynamics365/business-central/dev-itpro/develope
 
 9. Working with translation files  
 https://docs.microsoft.com/da-dk/dynamics365/business-central/dev-itpro/developer/devenv-work-with-translation-files  
+
+10. Migrating data from C/AL to AL  
+https://github.com/Microsoft/AL/issues/3944  
+https://github.com/Microsoft/AL/issues/2476  
+https://github.com/Microsoft/AL/issues/1689
