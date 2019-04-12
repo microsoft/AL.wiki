@@ -60,7 +60,7 @@ We still encourage you to use the above resources to minimize your reliance on D
 ### The type or method 'XYZ' cannot be used for 'Extension' development.
 We have blocked off a certain set of functions from being directly called from Extension code. The approach was based on a conservative static analysis resulting in some functions being blocked unnecessarily. If you require to use one or more of these functions please log an issue and provide a full list. We will analyze the request and unblock functions deemed safe.
 
-### Will features from the latest Dynamics 365 releases be back-ported to NAV 2018?
+### Will features from the latest Dynamics 365 releases be back-ported to older releases?
 
 Short answer: Only selected features.
 Longer answer: features in the development tools often depend on corresponding server changes/capabilities. Therefore, in many cases, back-porting dev environment features would mean back-porting server features. If these in turn depend on other features we quickly get into fully fledged development effort for an additional product. (And the problem would keep growing over time, with each following On-Prem version to maintain).
@@ -68,9 +68,7 @@ Longer answer: features in the development tools often depend on corresponding s
 We have instead decided to focus the development efforts on a single, latest version of the product. This of course means that the new features light-up first in the cloud releases (which are shipped on a monthly basis) but eventually they will all be available in the next On-Prem release.
 
 As a bit of technical background - codebase between D365 and On-Prem is in fact the same but only at the time of the release. I.e. D365 as of December 1st corresponded to NAV 2018. However, after the release the On-Prem product is branched for maintenance mode. Therefore any feature development in the branched product version comes at an additional cost.
-The proposal to release On-Prem version on a more frequent basis, in sync with the cloud version is something that we are aware of but it is a bigger, product-wise decision that will not be retro-actively made for NAV 2018. Such a decision would also have significant support, upgrade and development process consequences that need to be considered in a context broader than dev tools.
-
-Having said that, we will back-port selected features to NAV 2018 but it will be a case by case decision dependent on the costs/benefits of doing so. It will mean finding a balance between fixing truly blocking issues on NAV 2018 vs completing new feature development for the latest version (for example, we will be back-porting the fix for [#62](https://github.com/Microsoft/AL/issues/62) to NAV 2018).
+The proposal to release On-Prem version on a more frequent basis, in sync with the cloud version is something that we are aware of but it is a bigger, product-wide decision that will not be retro-actively made. Such a decision would also have significant support, upgrade and development process consequences that need to be considered in a context broader than dev tools.
 
 For more information on our release process, you can refer to [AL Developer Previews, multiple releases, and GitHub](https://blogs.msdn.microsoft.com/nav/2018/05/03/al-developer-previews-multiple-releases-and-github/).
 
@@ -93,8 +91,8 @@ The lifecycle for issues is (mix of label + milestone + open/closed state):
 - ships-in-future-update + milestone marked -  the issue was fixed in our source code repository and ships in the marked Milestone  
 - Closed and delivered - when the issue shipped in a public Dev Preview release
 
-### I found an issue on NAV 2018, what do I do?
-This GitHub repository is dedicated to handling issues and feedback for the latest Developer Preview releases of the AL development tools for Dynamics 365 Business Central. If you run into an issue on NAV 2018 you are welcome to report it here, if it reproduces on the latest codebase and we will fix it. However, to get the fix backported to NAV 2018 or to get a fix for an issue that no longer reproduces on the latest release you need to open a regular support case. 
+### I found an issue in an already released version of the product, what do I do?
+This GitHub repository is dedicated to handling issues and feedback for the latest Developer Preview releases of the AL development tools for Dynamics 365 Business Central. If you run into an issue in NAV 2018 or Business Central 2018 Fall you need to open a regular support case. 
 You can open Support Request to CSS through PartnerSource portal or contact your Service Account Manager (SAM) in the local subsidiary to understand what is included in your contract as of support incident and PAH (Partner Advisory Hours). Your SAM might also step by step direct you how to open a support request or how to get credentials if this is the first time for you / your company. 
 
 ### I found an issue not related to AL development, what do I do?
