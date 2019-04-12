@@ -91,7 +91,7 @@ The lifecycle for issues is (mix of label + milestone + open/closed state):
 - ships-in-future-update + milestone marked -  the issue was fixed in our source code repository and ships in the marked Milestone  
 - Closed and delivered - when the issue shipped in a public Dev Preview release
 
-### I found an issue in an already released version of the product, what do I do?
+### I found an issue in a version of the product that is not the latest, what do I do?
 This GitHub repository is dedicated to handling issues and feedback for the latest Developer Preview releases of the AL development tools for Dynamics 365 Business Central. If you run into an issue in NAV 2018 or Business Central 2018 Fall you need to open a regular support case. 
 You can open Support Request to CSS through PartnerSource portal or contact your Service Account Manager (SAM) in the local subsidiary to understand what is included in your contract as of support incident and PAH (Partner Advisory Hours). Your SAM might also step by step direct you how to open a support request or how to get credentials if this is the first time for you / your company. 
 
