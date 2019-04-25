@@ -65,7 +65,7 @@ On-Premise:
 We still encourage you to use the above resources to minimize your reliance on DotNet to make your solutions easily portable to the cloud. However, we are working on adding DotNet interop support to the new development environment and it will eventually be available. 
 
 ### The type or method 'XYZ' cannot be used for 'Extension' development.
-We have blocked off a certain set of functions from being directly called from Extension code. The approach was based on a conservative static analysis resulting in some functions being blocked unnecessarily. If you require to use one or more of these functions please log an issue and provide a full list. We will analyze the request and unblock functions deemed safe.
+We have blocked off a certain set of functions from being directly called from Extension code. The approach was based on a conservative static analysis resulting in some functions being blocked unnecessarily. If you require to use one or more of these functions please log an issue to https://github.com/Microsoft/ALAppExtensions and provide a full list.
 
 ### Will features from the latest Dynamics 365 releases be back-ported to older releases?
 
